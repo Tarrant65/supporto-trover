@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trover - Privacy & Supporto</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --container-bg: #1e1e1e;
+            --text-primary: #ffffff;
+            --text-secondary: #b0b0b0;
+            --accent-color: #64ffda;
+            --danger-color: #ff6b6b;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background-color: var(--container-bg);
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: var(--text-primary);
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            color: var(--accent-color);
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+        }
+
+        p, li {
+            color: var(--text-secondary);
+            font-size: 1rem;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .last-update {
+            font-size: 0.9rem;
+            color: #666;
+            margin-bottom: 40px;
+        }
+
+        /* Stile speciale per la sezione Cancellazione */
+        .deletion-section {
+            background-color: rgba(255, 107, 107, 0.1);
+            border: 1px solid var(--danger-color);
+            padding: 20px;
+            border-radius: 12px;
+            margin-top: 40px;
+        }
+
+        .deletion-title {
+            color: var(--danger-color);
+            margin-top: 0;
+            border-bottom: none;
+        }
+
+        a {
+            color: var(--accent-color);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Navigazione semplice */
+        .nav-links {
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #333;
+            text-align: center;
+        }
+        
+        .nav-links a {
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <div class="nav-links">
+            <a href="#privacy">Privacy Policy</a>
+            <a href="#deletion" style="color: var(--danger-color);">Elimina Account</a>
+        </div>
+
+        <div id="privacy">
+            <h1>Informativa sulla Privacy</h1>
+            <p class="last-update">Ultimo aggiornamento: 28 Novembre 2025</p>
+
+            <h2>1. Titolare del Trattamento</h2>
+            <p>L'applicazione <strong>Trover</strong> è sviluppata e gestita da un privato in Italia. Il trattamento dei dati avviene in conformità con il Regolamento (UE) 2016/679 (GDPR).</p>
+            <p>
+                <strong>Titolare del trattamento:</strong> Lorenzo Del Piano<br>
+                <strong>Contatto:</strong> <a href="mailto:tarrantdev@gmail.com">tarrantdev@gmail.com</a>
+            </p>
+
+            <h2>2. Dati che raccogliamo</h2>
+            <p>Per fornire le funzionalità di gestione collezioni, wishlist e organizzazione fisica, raccogliamo le seguenti tipologie di dati:</p>
+            <ul>
+                <li><strong>Dati Account:</strong> ID Utente (UID), Email e Immagine profilo (tramite autenticazione).</li>
+                <li><strong>Dati Collezioni e Wishlist:</strong> Nomi oggetti, immagini caricate, valori monetari, descrizioni e note inserite dall'utente.</li>
+                <li><strong>Dati Organizzativi:</strong> Nomi dei contenitori e posizioni fisiche degli oggetti.</li>
+                <li><strong>Dati di Abbonamento:</strong> Stato dell'abbonamento (Free/Pro) e cronologia degli acquisti in-app.</li>
+            </ul>
+
+            <h2>3. Permessi del Dispositivo</h2>
+            <p>L'applicazione richiede l'accesso ad alcune funzionalità del dispositivo solo quando necessario:</p>
+            <ul>
+                <li><strong>Fotocamera:</strong> Necessaria esclusivamente per la scansione dei QR Code associati ai contenitori fisici.</li>
+                <li><strong>Libreria Foto/Galleria:</strong> Necessaria per caricare le immagini degli oggetti nelle tue collezioni.</li>
+            </ul>
+
+            <h2>4. Servizi di Terze Parti</h2>
+            <p>Utilizziamo partner tecnici affidabili per gestire l'infrastruttura sicura e i pagamenti:</p>
+            <ul>
+                <li><strong>Google Firebase (Auth, Firestore, Storage):</strong> Per l'autenticazione, il salvataggio sincronizzato del database e l'hosting delle immagini.</li>
+                <li><strong>RevenueCat:</strong> Per la gestione degli abbonamenti In-App e la verifica dello stato Pro.</li>
+            </ul>
+
+            <h2>5. Come utilizziamo i tuoi dati</h2>
+            <p>I dati sono trattati per:</p>
+            <ul>
+                <li>Consentire la creazione e gestione dell'inventario e delle wishlist.</li>
+                <li>Sincronizzare i dati tra i tuoi dispositivi tramite cloud.</li>
+                <li>Gestire l'accesso alle funzionalità Pro tramite abbonamento.</li>
+                <li>Generare report di esportazione (PDF/CSV) su tua richiesta.</li>
+            </ul>
+
+            <h2>6. Conservazione dei dati</h2>
+            <p>I tuoi dati sono conservati fintanto che il tuo account è attivo. I dati vengono salvati sui server sicuri di Google Firebase.</p>
+
+            <h2>7. I tuoi Diritti (GDPR)</h2>
+            <p>In base al GDPR, hai il diritto di accedere, rettificare o cancellare i tuoi dati. Hai inoltre il diritto alla portabilità dei dati: Trover offre una funzione di "Esportazione CSV" (disponibile per tutti) e "Report PDF" (Pro) che ti permette di scaricare una copia del tuo inventario in qualsiasi momento.</p>
+        </div>
+
+        <div id="deletion" class="deletion-section">
+            <h2 class="deletion-title">Richiesta Cancellazione Account</h2>
+            <p>Rispettiamo il tuo diritto all'oblio. Se desideri eliminare definitivamente il tuo account e tutti i dati associati senza utilizzare la procedura automatica all'interno dell'app, puoi farlo seguendo questi passaggi:</p>
+            
+            <p><strong>Procedura via Email:</strong></p>
+            <ol>
+                <li>Invia una email a: <a href="mailto:tarrantdev@gmail.com">tarrantdev@gmail.com</a></li>
+                <li>L'email deve provenire dallo <strong>stesso indirizzo email</strong> con cui ti sei registrato nell'app (per verificare la tua identità).</li>
+                <li>Inserisci come oggetto dell'email: <strong>"Richiesta Cancellazione Account Trover"</strong>.</li>
+            </ol>
+            
+            <p><strong>Cosa succede dopo?</strong></p>
+            <p>Una volta ricevuta la richiesta, provvederemo a cancellare manualmente il tuo ID Utente (UID) dai nostri sistemi (Firebase Auth, Firestore e Storage) entro 30 giorni lavorativi. Questa azione è irreversibile e rimuoverà permanentemente tutte le tue collezioni, immagini e dati di abbonamento.</p>
+        </div>
+
+        <hr style="border: 0; border-top: 1px solid #333; margin: 40px 0;">
+        
+        <p style="text-align: center; font-size: 0.8rem;">
+            Per qualsiasi altra domanda, contatta il supporto a <a href="mailto:tarrantdev@gmail.com">tarrantdev@gmail.com</a>
+        </p>
+    </div>
+
+</body>
+</html>
